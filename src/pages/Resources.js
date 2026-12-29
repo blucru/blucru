@@ -29,6 +29,16 @@ const resourcesData = {
         links: [
           { label: 'View DECODE Portfolio (PDF)', url: 'https://drive.google.com/file/d/18aUvFSsZpxOcQPPABLQv0E8hnOZliFLA/preview' }
         ]
+      },
+      {
+        title: 'Treadline',
+        description: 'Our open-source pure pursuit path following library and visualizer for tank drives. It ran all of the autonomous pathing on our DECODE robot.',
+        icon: '🛤️',
+        links: [
+          { label: 'Visit the Treadline site', url: 'https://blu-cru.github.io/Treadline/' },
+          { label: 'Open the visualizer', url: 'https://blu-cru.github.io/Treadline/visualizer/' },
+          { label: 'View Treadline on GitHub', url: 'https://github.com/Blu-Cru/Treadline' }
+        ]
       }
     ]
   },
@@ -71,7 +81,7 @@ export default function Resources() {
         title={[
           { text: 'RESOURCES', highlight: true },
         ]}
-        subtitle="Access our Robot CAD and Portfolio documents from championship seasons."
+        subtitle="Access our Robot CAD, Portfolio documents, and open-source software from championship seasons."
       />
 
       <section className="resources-section" style={{ paddingTop: '4rem', paddingBottom: '4rem' }}>
